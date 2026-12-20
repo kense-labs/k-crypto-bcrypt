@@ -1,6 +1,6 @@
 package {
     name = "crypto_bcrypt"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0328 K 历史摘要兼容 (数据格式与安全 / 密码服务)"
